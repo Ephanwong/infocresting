@@ -1,0 +1,14 @@
+{
+  "name": "infocresting",
+  "version": "1.0.0",
+  "description": "Engineering Intelligent Digital Futures",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build required for static HTML'",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
